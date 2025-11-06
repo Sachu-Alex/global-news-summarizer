@@ -43,5 +43,13 @@ ENV/
 .DS_Store
 Thumbs.db
 
-# Data files (optional - uncomment if you don't want to track data)
-# data/
+# Generated files
+latest_summary.json
+raw_articles.json
+
+# Temporary data (keep directory structure but ignore contents)
+data/raw/*.json
+data/summaries/*.json
+
+# Streamlit
+.streamlit/
